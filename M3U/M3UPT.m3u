@@ -19,7 +19,7 @@ https://streaming-live.rtp.pt/liverepeater/rtp2HD.smil/playlist.m3u8
 https://sic.live.impresa.pt/sic1080p.m3u8
 
 #EXTINF:-1 group-title="TV" tvg-id="TVI.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVI.png",TVI
-https://video-auth6.iol.pt/live_tvi/live_tvi/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMzEvMjAyNiAxMDoxNDo1IEFNJmhhc2hfdmFsdWU9MlFrbTBpaUN1UE5BSkJXWnNFKytmUT09JnZhbGlkbWludXRlcz0xNDQwJmlkPWU4OWMyNjcyLWMxYzYtNGM4Mi05NzVkLTFjNTc3YzhlNjFhNA==/
+https://video-auth6.iol.pt/live_tvi/live_tvi/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMzEvMjAyNiA2OjI1OjIgUE0maGFzaF92YWx1ZT1XUnNkTzB6b0Q3dUpVYnNwb3F0RjFBPT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9MjYwOTkzZGYtNDBlNC00ZTYzLTk0YzMtNTE0NDQ4Y2ViNWNm/
 
 #EXTINF:-1 group-title="TV" tvg-id="sicnhd.tv.vodafone.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/SIC-Notícias.png",SIC Notícias
 #EXTVLCOPT:http-user-agent=Firefox
@@ -34,22 +34,22 @@ https://sicnot.live.impresa.pt/sicnot.m3u8
 https://streaming-live.rtp.pt/liverepeater/smil:rtpnHD.smil/playlist.m3u8
 
 #EXTINF:-1 group-title="TV" tvg-id="CNNPortugal.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CNN-Portugal.png",CNN Portugal
-https://video-auth7.iol.pt/live_cnn/live_cnn/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMzEvMjAyNiAxMDoxNDo1IEFNJmhhc2hfdmFsdWU9L3ltTGpxNWF4SHNlc2NjK00wbTRHQT09JnZhbGlkbWludXRlcz0xNDQwJmlkPTE0Mjk2MGEzLWZjZTQtNDNlNC1iZTUxLTNkOTc5ZmVhNzU5YQ==/
+https://video-auth7.iol.pt/live_cnn/live_cnn/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMzEvMjAyNiA2OjI1OjIgUE0maGFzaF92YWx1ZT1CL1RVdWpDSUlFOHZpYlZqKzd5a3hnPT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9MGQ5ZWIyOTEtYTRhOC00NjRmLWI4ZTUtYTk0NWRjZTE0ZmJi/
 
 #EXTINF:-1 group-title="TV" tvg-id="ARTV.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/ARTV.png",ARTV
 https://playout175.livextend.cloud/livenlin4/_definst_/2liveartvpub2/playlist.m3u8
 
 #EXTINF:-1 group-title="TV" tvg-id="VPlusTVI.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/vmaistvi.png",V+ TVI
-https://video-auth2.iol.pt/live_vmais/live_vmais/edge_servers/vmais-720p/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMzEvMjAyNiAxMDoxNDo2IEFNJmhhc2hfdmFsdWU9QzNicnRYRGRDMXVCMnk4SU9PWVdxUT09JnZhbGlkbWludXRlcz0xNDQwJmlkPTBhZmIzNDdhLTI2OTYtNGM4OC04MTkwLTUyM2JlNjk2NmY5Mg==/
+https://video-auth2.iol.pt/live_vmais/live_vmais/edge_servers/vmais-720p/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMzEvMjAyNiA2OjI1OjMgUE0maGFzaF92YWx1ZT1qNlBFYjZlTE56MWtBbHYwYmQxeDF3PT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9N2NmNmZlOTctZDYxNi00YzY5LTk1ODUtOWJmZDMxMWUzNDgx/
 
 #EXTINF:-1 group-title="TV" tvg-id="TVIFiccao.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVI-Ficção.png",TVI Ficção
-https://video-auth1.iol.pt/live_tvi_ficcao/live_tvi_ficcao/edge_servers/tvificcao-720p/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMzEvMjAyNiAxMDoxNDo2IEFNJmhhc2hfdmFsdWU9cTBHTkxEZlVEVDFCM2hoaXdvK0hSZz09JnZhbGlkbWludXRlcz0xNDQwJmlkPWVmOGRlMDFmLTY4YWQtNGZkNi05YzAwLTE0N2E4MzdlMGYxYw==/
+https://video-auth1.iol.pt/live_tvi_ficcao/live_tvi_ficcao/edge_servers/tvificcao-720p/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMzEvMjAyNiA2OjI1OjMgUE0maGFzaF92YWx1ZT1FV2lqZTlVTnRKRnNjZE43UDNvRlNRPT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9MGJlMzkzZGEtZDk3OS00OTdhLTk0Y2UtMDg4MTM0OWE4ZGE3/
 
 #EXTINF:-1 group-title="TV" tvg-id="TVIAfrica.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVI_África.png",TVI Africa
 https://video-auth4.iol.pt/live_tvi_africa/live_tvi_africa/edge_servers/tviafrica-480p/playlist.m3u8
 
 #EXTINF:-1 group-title="TV" tvg-id="TVIReality.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVI-Reality.png",TVI Reality
-https://video-auth6.iol.pt/live_tvi_reality/live_tvi_reality/edge_servers/tvireality-720_passthrough/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMzEvMjAyNiAxMDoxNDo3IEFNJmhhc2hfdmFsdWU9NVFyYVU4ZUR3cEpsZktpcTVPditUdz09JnZhbGlkbWludXRlcz0xNDQwJmlkPWZhNTNlNjU1LWQxMzItNGZlOS05NzZhLTNkMzU5ZWQ1OTQwMQ==/
+https://video-auth6.iol.pt/live_tvi_reality/live_tvi_reality/edge_servers/tvireality-720_passthrough/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMzEvMjAyNiA2OjI1OjQgUE0maGFzaF92YWx1ZT0rNWdvQlV6dm1LOUxFT2RIU0NHQmtBPT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9OWJlYjZiMzUtMWI0Yi00YmY4LTllMWQtNjA4ZjZkZWEwM2Q2/
 
 #EXTINF:-1 group-title="TV" tvg-id="SICReplay.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/SIC-Replay.png",SIC Replay
 #EXTVLCOPT:http-user-agent=IE
@@ -128,7 +128,7 @@ https://streaming-live.rtp.pt/liverepeater/rtpmadeira.smil/playlist.m3u8
 https://streaming-live.rtp.pt/liverepeater/rtpi.smil/playlist.m3u8
 
 #EXTINF:-1 group-title="TV" tvg-id="TVIInternacional.pt" tvg-logo="https://github.com/LITUATUI/M3UPT/raw/main/logos/TVI-Internacional.png",TVI Internacional
-https://video-auth6.iol.pt/live_tvi_internacional/live_tvi_internacional/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMzEvMjAyNiAxMDoxNDo3IEFNJmhhc2hfdmFsdWU9K09VK3Nad2xJSjE4eGVjWXkvRTFXUT09JnZhbGlkbWludXRlcz0xNDQwJmlkPTUzMTJmNTFmLWZjMzQtNGZkYi1iN2ZkLTc4MmE2NWEyMWYzYQ==/
+https://video-auth6.iol.pt/live_tvi_internacional/live_tvi_internacional/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMzEvMjAyNiA2OjI1OjQgUE0maGFzaF92YWx1ZT1SeDc4Y0pKRGxGZ0d6TllFRjcxMXRnPT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9ZjA5NTg0NzMtMTY2YS00ZjZlLTlmMzAtOTZiNTE4NmQ0NzI1/
 
 #EXTINF:-1 group-title="TV" tvg-id="GaliciaTVEuropa.es" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVG.png",TV Galicia
 https://crtvg-europa.flumotion.cloud/playlist.m3u8
